@@ -21,3 +21,12 @@ jobs:
           [ -f archivo.txt ] && echo "Artefacto verificado" || exit 1
           echo "Verificando estructura del proyecto:"
           ls -la ..
+
+      - name: Validar existencia de READ.md
+        run: |
+          if [ -f "READ.md" ]; then
+            echo "Validación exitosa: READ.md existe."
+          else0
+            echo "Error: falta el archivo READ.md"
+            exit 1
+          fi
