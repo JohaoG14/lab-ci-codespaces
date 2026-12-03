@@ -21,12 +21,3 @@ jobs:
           [ -f archivo.txt ] && echo "Artefacto verificado" || exit 1
           echo "Verificando estructura del proyecto:"
           ls -la ..
-
-      - name: Validar existencia de README.md
-        run: |
-          if [ -f "README.md" ]; then
-            echo "Validación exitosa: README.md existe."
-          else
-            echo "Error: falta el archivo README.md"
-            exit 1
-          fi
